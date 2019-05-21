@@ -1,3 +1,6 @@
+# Welcome to the PyWireframe wiki!
+
 ![banner](https://i.imgur.com/jDUmId1.png)
 
-Welcome to the PyWireframe wiki!
+Here you can find all the info you'll ever need about PyWireframe!
+
