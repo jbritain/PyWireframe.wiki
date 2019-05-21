@@ -1,3 +1,3 @@
-![banner](https://drive.google.com/file/d/1W5lYTkSP5Q2lNt63uKj959A3LQpswwKw/view?usp=sharing)
+![banner](https://imgur.com/a/cMGtVkZ)
 
 Welcome to the PyWireframe wiki!
