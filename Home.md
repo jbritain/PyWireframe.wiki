@@ -1,3 +1,3 @@
-![banner](https://imgur.com/a/cMGtVkZ)
+![banner](https://imgur.com/jDUmId1)
 
 Welcome to the PyWireframe wiki!
