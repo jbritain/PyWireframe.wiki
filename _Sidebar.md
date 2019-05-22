@@ -11,4 +11,4 @@
 
 ### External Links
 * [PyPi](https://pypi.org/project/PyWireframe/)
-* [Website](https://hyperhamster535.github.io/pywireframe)
+* [Website](https://hyperhamster535.github.io/PyWireframe)
