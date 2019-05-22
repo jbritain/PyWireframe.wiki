@@ -2,6 +2,7 @@
 
 ### Getting Started
 * [Overview](https://github.com/HyperHamster535/PyWireframe/wiki/Overview)
+* [Installation](https://github.com/HyperHamster535/PyWireframe/wiki/Installation)
 * [FAQ](https://github.com/HyperHamster535/PyWireframe/wiki/FAQ)
 
 ### Usage
