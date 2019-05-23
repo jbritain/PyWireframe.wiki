@@ -8,6 +8,7 @@
 ### Usage
 * [Starting PyWireframe](https://github.com/HyperHamster535/PyWireframe/wiki/Starting-PyWireframe)
 * [Refresh()](https://github.com/HyperHamster535/PyWireframe/wiki/The-refresh()-Function)
+* [Dynamic Objects](https://github.com/HyperHamster535/PyWireframe/wiki/Dynamic-Objects)
 * [Objects](https://github.com/HyperHamster535/PyWireframe/wiki/Objects)
 * [Shapes](https://github.com/HyperHamster535/PyWireframe/wiki/Shapes)
 * [The Camera](https://github.com/HyperHamster535/PyWireframe/wiki/Camera)
