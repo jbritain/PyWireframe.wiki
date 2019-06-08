@@ -13,6 +13,7 @@
 * [Shapes](https://github.com/HyperHamster535/PyWireframe/wiki/Shapes)
 * [The Camera](https://github.com/HyperHamster535/PyWireframe/wiki/Camera)
 * [printMode(mode)](https://github.com/HyperHamster535/PyWireframe/wiki/The-printMode(mode)-Function)
+* [debug()](https://github.com/HyperHamster535/PyWireframe/wiki/The-debug()-Function)
 
 ### External Links
 * [PyPi](https://pypi.org/project/PyWireframe/)
