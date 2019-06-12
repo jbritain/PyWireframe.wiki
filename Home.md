@@ -4,5 +4,5 @@
 
 Here you can find all the info you'll ever need about PyWireframe!
 
-If you are documentation, it's moved to [ReadTheDocs](pywireframe.readthedocs.io).
+If you are documentation, it's moved to [ReadTheDocs](https://pywireframe.readthedocs.io).
 
